@@ -1,4 +1,3 @@
-Reflexión Final — Taller de Pruebas de Integración y Sistema
 
 Autor: Diego Alejandro Gómez Papagayo
 
