@@ -24,3 +24,6 @@ Lo más importante que aprendí es que mvn test y mvn verify sirven propósitos 
 También aprendí que la cobertura de JaCoCo no se suma automáticamente entre los dos ciclos: hace falta la fase de merge (combinar jacoco.exec y jacoco-it.exec en jacoco-merged.exec) y una ejecución de report que apunte a ese archivo combinado. Sin ese paso, la cobertura de las pruebas de integración simplemente no contaría, y llegar al 80% global exigido sería, en la práctica, imposible solo con pruebas unitarias.
 
 Por último, ver en la práctica que Docker no siempre está disponible (me pasó en una corrida real: RegistryRepositoryPostgresIT se saltó con Skipped: 5 en vez de fallar) reforzó por qué el taller insiste en usar @EnabledIf en vez de dejar que la prueba falle: en un pipeline de CI real, un compañero sin Docker configurado no debería ver el build en rojo por una dependencia de infraestructura que no le corresponde resolver ahí mismo.
+<img width="1916" height="1022" alt="image" src="https://github.com/user-attachments/assets/cacb75b6-b734-45cc-ae21-a07bf9d4b5ec" />
+<img width="1915" height="1078" alt="image" src="https://github.com/user-attachments/assets/cbbd32aa-02b5-45d0-88da-a3c1691df399" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/6799ea33-4ceb-4c06-bf91-08bec25ab17f" />
